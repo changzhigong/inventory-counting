@@ -1,0 +1,8 @@
+{
+  "project_type": "miniprogram",
+  "sub_project_type": "",
+  "name": "库存盘点小程序",
+  "app_slug": "inventory-counting",
+  "version_description": "完成登录、仓库选择、盘点功能开发",
+  "preview_type": "mobile"
+}

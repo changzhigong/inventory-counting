@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build outputs
+dist/
+*/dist/
+build/
+*/build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.tcb
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CloudStudio
+.cloudstudio
+.cloudstudio.lock
+
+# Genie system files (not project code)
+.codebuddy/
+
+# Database scripts cache
+.codebuddy/skills/genie-tcb-db-integrator/scripts/.cache/

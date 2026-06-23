@@ -1,0 +1,22 @@
+[
+  {
+    "pageKey": "counting",
+    "title": "库存盘点",
+    "url": "/counting"
+  },
+  {
+    "pageKey": "login",
+    "title": "库存盘点",
+    "url": "/login"
+  },
+  {
+    "pageKey": "report",
+    "title": "库存盘点",
+    "url": "/report"
+  },
+  {
+    "pageKey": "warehouse",
+    "title": "库存盘点",
+    "url": "/warehouse"
+  }
+]

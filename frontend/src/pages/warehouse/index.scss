@@ -1,0 +1,130 @@
+.warehouse-page {
+  min-height: 100vh;
+  background: #F5F7FA;
+  padding-bottom: 120px;
+}
+
+.wh-header {
+  background: linear-gradient(135deg, #07C160, #06AD56);
+  padding: 48px 32px 40px;
+}
+
+.wh-greeting {
+  display: block;
+  font-size: 26px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 12px;
+}
+
+.wh-title {
+  display: block;
+  font-size: 40px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.wh-list {
+  padding: 24px;
+}
+
+.wh-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s;
+}
+
+.wh-card:active {
+  transform: scale(0.98);
+  opacity: 0.9;
+}
+
+.wh-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 24px;
+  flex-shrink: 0;
+}
+
+.wh-icon-text {
+  font-size: 40px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.wh-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.wh-name {
+  display: block;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.wh-meta {
+  display: block;
+  font-size: 24px;
+  color: #999;
+  margin-bottom: 12px;
+}
+
+.wh-zones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.zone-tag {
+  display: inline-block;
+  background: #E8F8EE;
+  color: #07C160;
+  font-size: 22px;
+  padding: 4px 12px;
+  border-radius: 6px;
+}
+
+.wh-arrow {
+  font-size: 36px;
+  color: #ccc;
+  margin-left: 12px;
+}
+
+.loading-wrap {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.loading-text {
+  font-size: 28px;
+  color: #999;
+}
+
+.wh-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px 32px 40px;
+  background: #fff;
+  border-top: 1px solid #eee;
+}
+
+.logout-btn {
+  display: block;
+  text-align: center;
+  font-size: 28px;
+  color: #e74c3c;
+  padding: 20px;
+}
